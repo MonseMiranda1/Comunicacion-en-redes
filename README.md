@@ -1,5 +1,5 @@
 # Comunicacion-en-redes
-# 🧩 COMUNICACIÓN DE REDES
+
 
 Es el proceso de enviar y recibir información entre dispositivos (computadores, celulares, servidores).
 
